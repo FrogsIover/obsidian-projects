@@ -60,6 +60,6 @@ Set-Location $vaultPath
 git add -A
 $hasChanges = git status --porcelain
 if ($hasChanges) {
-    git commit -m "auto: git-activity digest $today" | Out-Null
-    git push origin main 2>&1 | Out-Null
+    git commit -m "auto: git-activity digest $today" *> $null
+    git push origin main *> $null
 }
